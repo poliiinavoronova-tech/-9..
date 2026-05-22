@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Руководства телефонии | Журнал «Телефония сегодня»</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 2px solid #007acc;
+        }
+        h1 {
+	color: #333333;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav li {
+            display: inline;
+            margin-right: 15px;
+        }
+        .news-list {
+            max-width: 800px;
+            margin: 30px auto;
+        }
+        .news-item {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .news-date {
+            color: #666;
+            font-size: 0.9em;
+        }
+        .news-title {
+            margin: 10px 0;
+        }
+        .news-excerpt {
+            margin-bottom: 15px;
+        }
+        .read-more {
+	color: #000000;
+	text-decoration: none;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Журнал «Телефония сегодня»</h1>
+        
+            <ul>
+                <li><a href="indextelefonia.html">Главная</a></li>
+                <li><a href="news.html">Новости</a></li>
+                <li><a href="reviews.html">Обзоры</a></li>
+                <li><a href="guides.html">Руководства</a></li>
+                <li><a href="about.html">О нас</a></li>
+            </ul>
+       
+    </header>
+    <h2>Руководства по телефонии</h2>
+        <p>Практические инструкции по настройке и использованию телефонии для бизнеса и дома.</p>
+
+        <!-- Руководство 1 -->
+        <article class="guide-card">
+            <h3 class="guide-title">Как настроить IP-телефон Yealink SIP-T48U</h3>
+          <p>Время чтения: 15 мин | Уровень: средний</p>
+            <ol class="steps">
+                <li>Подключите телефон к сети Ethernet и питанию.</li>
+                <li>Найдите IP-адрес телефона в меню <strong>Status → Network Status</strong>.</li>
+                <li>Откройте веб-браузер и введите IP-адрес для доступа к веб‑интерфейсу.</li>
+                <li>Войдите под учётной записью <strong>admin / admin</strong>.</li>
+                <li>Перейдите в раздел <strong>Account → Account 1</strong>.</li>
+                <li>Заполните параметры SIP                </li>
+                <li>Сохраните настройки и перезагрузите телефон.</li>
+          </ol>
+            
+                <strong>Совет:</strong> Если телефон не регистрируется, проверьте правильность SIP-сервера и наличие интернет-соединения.
+            </div>
+        </article>
+
+        <!-- Руководство 2 -->
+        <article class="guide-card">
+            <h3 class="guide-title">Настройка виртуальной АТС на Asterisk</h3>
+          <p>Время чтения: 25 мин | Уровень: продвинутый</p>
+            <ol class="steps">
+                <li>Установите Asterisk на сервер с Linux (рекомендуется Ubuntu Server).</li>
+                <li>Настройте сетевые параметры сервера.</li>
+                <li>Отредактируйте конфигурационные файлы:                </li>
+                <li>Добавьте внутренние номера в формате.</li>
+                <li>Настройте исходящие маршруты через SIP-провайдера.</li>
+                <li>Запустите Asterisk командой<code> </code>и проверьте логи.</li>
+          </ol>
+            
+                <strong>Совет:</strong> Используйте FreePBX для упрощения настройки через веб-интерфейс.
+            </div>
+        </article>
+
+        <!-- Руководство 3 -->
+<article class="guide-card">
+            <h3 class="guide-title">Подключение аналогового телефона к IP-сети через VoIP-шлюз</h3>
+            <p>Время чтения: 10 мин | Уровень: начальный</p>
+            <ol class="steps">
+                <li>Подключите VoIP-шлюз к роутеру через Ethernet-кабель.</li>
+                <li>Подсоедините аналоговый телефон к порту FXS шлюза.</li>
+                <li>Получите доступ к веб-интерфейсу шлюза по его IP-адресу.</li>
+                <li>В настройках SIP укажите параметры вашего провайдера.</li>
+                <li>Проверьте регистрацию в статусе устройства.</li>
+                <li>Сделайте тестовый звонок.</li>
+            </ol>
+         
+                <strong>Совет:</strong> Убедитесь, что шлюз получает питание (PoE или адаптер).</div>
+        </article>
+
+       
+         <footer>
+        <p>© 2026 Журнал «Телефония сегодня». Все права защищены.</p>
+    </footer>
+</body>
+</html>
